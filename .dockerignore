@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+.git/
+data/
+*.db*
+*.sqlite*
+config/*.local.yaml
+tests/
+.pytest_cache/
+**/__pycache__/

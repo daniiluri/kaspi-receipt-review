@@ -1,0 +1,13 @@
+[Unit]
+Description=Kaspi Receipt Review for Telegram
+
+[Service]
+WorkingDirectory=%h/projects/kaspi-receipt-review
+EnvironmentFile=%h/projects/kaspi-receipt-review/.env
+ExecStart=%h/projects/kaspi-receipt-review/.venv/bin/python -m bot.main
+Restart=on-failure
+RestartSec=10s
+UMask=0077
+
+[Install]
+WantedBy=default.target
